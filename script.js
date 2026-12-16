@@ -339,3 +339,52 @@ if (form) {
     }, 1200);
   });
 }
+
+/* ---------------------------------------------------------------
+   Welcome popup, shown on first visit
+   --------------------------------------------------------------- */
+
+const welcomePopup = document.getElementById('welcome-popup');
+const welcomeKey = 'xavier-welcome-seen';
+
+function welcomeWasSeen() {
+  try {
+    return window.localStorage.getItem(welcomeKey) === '1';
+  } catch (error) {
+    return false;
+  }
+}
+
+function rememberWelcome() {
+  try {
+    window.localStorage.setItem(welcomeKey, '1');
+  } catch (error) {
+    /* Storage can be blocked. The popup still closes for this visit. */
+  }
+}
+
+if (welcomePopup && typeof welcomePopup.showModal === 'function' && !welcomeWasSeen()) {
+  const welcomeClose = document.getElementById('welcome-close');
+  const welcomeStart = document.getElementById('welcome-start');
+
+  const closeWelcome = () => {
+    if (welcomePopup.open) welcomePopup.close();
+  };
+
+  welcomePopup.addEventListener('close', () => {
+    document.body.classList.remove('popup-open');
+    rememberWelcome();
+  });
+
+  if (welcomeClose) welcomeClose.addEventListener('click', closeWelcome);
+  if (welcomeStart) welcomeStart.addEventListener('click', closeWelcome);
+
+  welcomePopup.addEventListener('click', (event) => {
+    if (event.target === welcomePopup) closeWelcome();
+  });
+
+  window.setTimeout(() => {
+    document.body.classList.add('popup-open');
+    welcomePopup.showModal();
+  }, 400);
+}

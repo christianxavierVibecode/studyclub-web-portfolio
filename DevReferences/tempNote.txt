@@ -1,0 +1,21 @@
+Tambahkan sebuah **Welcome Popup (Pop-up Selamat Datang)** pada website portfolio ini.
+
+Gunakan pesan berikut sebagai konten popup:
+
+"Selamat Datang di Portfolio Saya!
+
+Terima kasih telah berkunjung. Website ini merupakan representasi perjalanan, pengalaman, dan karya yang telah saya kembangkan. Silakan jelajahi untuk mengenal lebih jauh tentang saya dan project yang pernah saya kerjakan."
+
+**Ketentuan implementasi:**
+
+1. Tambahkan fitur tanpa mengubah atau merusak fungsionalitas dan desain komponen website yang sudah ada.
+2. Sesuaikan tampilan popup dengan tema visual, warna, tipografi, dan gaya desain website.
+3. Popup ditampilkan ketika pengguna pertama kali mengunjungi website.
+4. Sediakan tombol untuk menutup popup agar pengguna dapat melanjutkan menjelajahi website.
+5. Pastikan popup responsif dan nyaman digunakan pada perangkat desktop maupun mobile.
+6. Gunakan struktur kode yang sudah tersedia dan hindari perubahan pada bagian yang tidak berkaitan dengan fitur ini.
+
+**Penting:** Fokus hanya pada implementasi fitur yang diminta. Jangan melakukan refactoring atau perubahan tambahan di luar kebutuhan.
+
+git add .
+git commit -m "feat: add welcome popup"
