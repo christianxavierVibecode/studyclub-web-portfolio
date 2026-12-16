@@ -11,14 +11,14 @@ Standar ini wajib diikuti setiap kali AI membuat, menyarankan, atau melakukan co
 
 Pesan commit **wajib** menjelaskan perubahan secara jelas dan **wajib** diawali salah satu prefix berikut:
 
-| Prefix | Kapan dipakai |
-|--------|---------------|
-| `feat` | Menambah fitur atau kemampuan baru |
-| `fix` | Memperbaiki bug atau kesalahan |
-| `docs` | Perubahan dokumentasi saja (README, panduan, komentar dokumen) |
-| `style` | Perubahan tampilan/format kode yang tidak mengubah logika (spasi, indentasi, titik koma, CSS/UI polish) |
-| `refactor` | Merapikan struktur kode tanpa menambah fitur atau memperbaiki bug |
-| `chore` | Pekerjaan pendukung: konfigurasi, dependency, build, tooling, pembersihan file |
+| Prefix     | Kapan dipakai                                                                                           |
+| ---------- | ------------------------------------------------------------------------------------------------------- |
+| `feat`     | Menambah fitur atau kemampuan baru                                                                      |
+| `fix`      | Memperbaiki bug atau kesalahan                                                                          |
+| `docs`     | Perubahan dokumentasi saja (README, panduan, komentar dokumen)                                          |
+| `style`    | Perubahan tampilan/format kode yang tidak mengubah logika (spasi, indentasi, titik koma, CSS/UI polish) |
+| `refactor` | Merapikan struktur kode tanpa menambah fitur atau memperbaiki bug                                       |
+| `chore`    | Pekerjaan pendukung: konfigurasi, dependency, build, tooling, pembersihan file                          |
 
 ## Format
 

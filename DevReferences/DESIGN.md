@@ -4,26 +4,26 @@
 
 **Theme:** dark only
 
-Sistem ini menggabungkan identitas Crimson Ronin (warna, ilustrasi, tipografi hero) dengan disiplin komponen bergaya Raycast (surface bertingkat, garis tipis, bayangan *keyboard key*, grid 8px). Jika keduanya bertentangan, **Crimson Ronin yang menang**.
+Sistem ini menggabungkan identitas Crimson Ronin (warna, ilustrasi, tipografi hero) dengan disiplin komponen bergaya Raycast (surface bertingkat, garis tipis, bayangan _keyboard key_, grid 8px). Jika keduanya bertentangan, **Crimson Ronin yang menang**.
 
 ### Keputusan penggabungan
 
-| Topik | Referensi Raycast | Yang dipakai di sini |
-|---|---|---|
-| Canvas | `#040506` | `--bg-void` `#0B070C` |
-| Aksen | Coral `#ff6363` | `--accent-crimson` dan `--accent-ember` |
-| Hero | Geometri gradien merah/biru | Ilustrasi ronin penuh layar |
-| Headline hero | 56px / 400, tracking positif | 700, `-0.03em`, `clamp()` |
-| Tombol utama | Mist `#e6e6e6` | `--moon-cream` dengan teks `--bg-void` |
-| Navbar | Pill kaca melayang | Transparan di atas hero, menjadi kaca setelah scroll |
-| Biru dan hijau dekoratif | Dipakai | Dihapus |
+| Topik                    | Referensi Raycast            | Yang dipakai di sini                                 |
+| ------------------------ | ---------------------------- | ---------------------------------------------------- |
+| Canvas                   | `#040506`                    | `--bg-void` `#0B070C`                                |
+| Aksen                    | Coral `#ff6363`              | `--accent-crimson` dan `--accent-ember`              |
+| Hero                     | Geometri gradien merah/biru  | Ilustrasi ronin penuh layar                          |
+| Headline hero            | 56px / 400, tracking positif | 700, `-0.03em`, `clamp()`                            |
+| Tombol utama             | Mist `#e6e6e6`               | `--moon-cream` dengan teks `--bg-void`               |
+| Navbar                   | Pill kaca melayang           | Transparan di atas hero, menjadi kaca setelah scroll |
+| Biru dan hijau dekoratif | Dipakai                      | Dihapus                                              |
 
 ---
 
 ## 1. Visual Theme & Atmosphere
 
 - Suasana sinematik gelap bernuansa ilustrasi Jepang: siluet ronin di puncak tebing menghadap bulan purnama krem besar dan awan merah tua.
-- Kontras tinggi antara ilustrasi satu layar (`100vh`) dan elemen UI minimalis berlapis kaca tipis (*frosted glass*).
+- Kontras tinggi antara ilustrasi satu layar (`100vh`) dan elemen UI minimalis berlapis kaca tipis (_frosted glass_).
 - Dua babak: **hero** dramatis (warna penuh), lalu **konten** yang tenang (hampir monokrom, merah hanya sebagai tanda baca).
 - Kedalaman berasal dari atmosfer ilustrasi di hero dan dari garis serta inset highlight di bawahnya, bukan drop shadow besar.
 - Tidak memakai kartu berjejer tanpa alasan, gradien ungu/biru generik, atau dekorasi ikon berlebih.
@@ -34,27 +34,27 @@ Sistem ini menggabungkan identitas Crimson Ronin (warna, ilustrasi, tipografi he
 
 ### 2.1 Token inti
 
-| Token | Nilai | Peran |
-|---|---|---|
-| `--bg-void` | `#0B070C` | Canvas, bayangan tebing bawah, footer |
-| `--accent-crimson` | `#B82532` | Awan merah, pantulan cakrawala, penanda brand |
-| `--accent-ember` | `#D94B43` | Highlight tepi awan, kabut lembah, aksen teks kecil |
-| `--surface-slate` | `#233044` | Langit atas di balik awan |
-| `--moon-cream` | `#F3DFC1` | Titik fokus bulan, tombol utama, focus ring |
-| `--text-primary` | `#FFFFFF` | Brand, judul, teks tombol kaca |
-| `--text-secondary` | `rgba(255,255,255,0.86)` | Subjudul, link navigasi |
-| `--glass-bg` | `rgba(255,255,255,0.14)` | Pill CLI, tombol outline |
-| `--glass-border` | `rgba(255,255,255,0.32)` | Garis tepi 1px pada elemen kaca |
+| Token              | Nilai                    | Peran                                               |
+| ------------------ | ------------------------ | --------------------------------------------------- |
+| `--bg-void`        | `#0B070C`                | Canvas, bayangan tebing bawah, footer               |
+| `--accent-crimson` | `#B82532`                | Awan merah, pantulan cakrawala, penanda brand       |
+| `--accent-ember`   | `#D94B43`                | Highlight tepi awan, kabut lembah, aksen teks kecil |
+| `--surface-slate`  | `#233044`                | Langit atas di balik awan                           |
+| `--moon-cream`     | `#F3DFC1`                | Titik fokus bulan, tombol utama, focus ring         |
+| `--text-primary`   | `#FFFFFF`                | Brand, judul, teks tombol kaca                      |
+| `--text-secondary` | `rgba(255,255,255,0.86)` | Subjudul, link navigasi                             |
+| `--glass-bg`       | `rgba(255,255,255,0.14)` | Pill CLI, tombol outline                            |
+| `--glass-border`   | `rgba(255,255,255,0.32)` | Garis tepi 1px pada elemen kaca                     |
 
 ### 2.2 Token turunan (tambahan untuk area di bawah hero)
 
-| Token | Nilai | Peran |
-|---|---|---|
-| `--surface-card` | `#140E16` | Kartu dan panel, satu tingkat di atas canvas |
-| `--surface-recessed` | `#1C141E` | Input, code block, area tertanam |
-| `--surface-tint` | `#2A0F16` | Latar hangat bernuansa crimson, maksimal satu per layar |
-| `--text-muted` | `rgba(255,255,255,0.64)` | Metadata, caption, placeholder |
-| `--hairline` | `rgba(255,255,255,0.12)` | Divider dan border kartu |
+| Token                | Nilai                    | Peran                                                   |
+| -------------------- | ------------------------ | ------------------------------------------------------- |
+| `--surface-card`     | `#140E16`                | Kartu dan panel, satu tingkat di atas canvas            |
+| `--surface-recessed` | `#1C141E`                | Input, code block, area tertanam                        |
+| `--surface-tint`     | `#2A0F16`                | Latar hangat bernuansa crimson, maksimal satu per layar |
+| `--text-muted`       | `rgba(255,255,255,0.64)` | Metadata, caption, placeholder                          |
+| `--hairline`         | `rgba(255,255,255,0.12)` | Divider dan border kartu                                |
 
 ### 2.3 Jatah warna dan kontras
 
@@ -68,25 +68,25 @@ Sistem ini menggabungkan identitas Crimson Ronin (warna, ilustrasi, tipografi he
 
 ## 3. Typography
 
-| Peran | Font | Fallback |
-|---|---|---|
-| Display (`h1`, `h2`) | Plus Jakarta Sans | Inter, system-ui |
-| UI dan body | Inter | system-ui, -apple-system, sans-serif |
-| Mono | Geist Mono | JetBrains Mono, ui-monospace |
+| Peran                | Font              | Fallback                             |
+| -------------------- | ----------------- | ------------------------------------ |
+| Display (`h1`, `h2`) | Plus Jakarta Sans | Inter, system-ui                     |
+| UI dan body          | Inter             | system-ui, -apple-system, sans-serif |
+| Mono                 | Geist Mono        | JetBrains Mono, ui-monospace         |
 
-| Token | Ukuran | Bobot | Line height | Tracking | Pemakaian |
-|---|---|---|---|---|---|
-| `display` | `clamp(2.5rem, 5.2vw, 4.5rem)` | 700 | 1.05 | -0.03em | `h1` hero saja |
-| `heading-lg` | `clamp(2rem, 4vw, 3.5rem)` | 600 | 1.15 | -0.02em | Judul section |
-| `heading` | 32px | 600 | 1.15 | -0.01em | Sub-section |
-| `heading-sm` | 24px | 600 | 1.2 | 0 | Judul blok besar |
-| `subheading` | 20px | 500 | 1.3 | 0 | Judul kartu |
-| `body-lg` | 18px | 400 | 1.55 | 0 | Subjudul hero, lead |
-| `body` | 16px | 400 | 1.6 | 0 | Paragraf |
-| `ui` | 14px | 500 | 1.4 | 0 | Navbar, tombol, label |
-| `code` | 14px | 500 | 1.5 | 0 | Perintah CLI |
-| `meta` | 12px | 400 | 1.5 | 0.02em | Footer meta (mono) |
-| `eyebrow` | 11px | 500 | 1.2 | 0.08em | Label uppercase (mono) |
+| Token        | Ukuran                         | Bobot | Line height | Tracking | Pemakaian              |
+| ------------ | ------------------------------ | ----- | ----------- | -------- | ---------------------- |
+| `display`    | `clamp(2.5rem, 5.2vw, 4.5rem)` | 700   | 1.05        | -0.03em  | `h1` hero saja         |
+| `heading-lg` | `clamp(2rem, 4vw, 3.5rem)`     | 600   | 1.15        | -0.02em  | Judul section          |
+| `heading`    | 32px                           | 600   | 1.15        | -0.01em  | Sub-section            |
+| `heading-sm` | 24px                           | 600   | 1.2         | 0        | Judul blok besar       |
+| `subheading` | 20px                           | 500   | 1.3         | 0        | Judul kartu            |
+| `body-lg`    | 18px                           | 400   | 1.55        | 0        | Subjudul hero, lead    |
+| `body`       | 16px                           | 400   | 1.6         | 0        | Paragraf               |
+| `ui`         | 14px                           | 500   | 1.4         | 0        | Navbar, tombol, label  |
+| `code`       | 14px                           | 500   | 1.5         | 0        | Perintah CLI           |
+| `meta`       | 12px                           | 400   | 1.5         | 0.02em   | Footer meta (mono)     |
+| `eyebrow`    | 11px                           | 500   | 1.2         | 0.08em   | Label uppercase (mono) |
 
 - Subjudul hero: lebar maksimal `42ch`, dua baris ringkas.
 - Paragraf panjang: maksimal `65ch`.
@@ -100,47 +100,45 @@ Sistem ini menggabungkan identitas Crimson Ronin (warna, ilustrasi, tipografi he
 
 Unit dasar **8px**. Skala: `8, 16, 24, 32, 40, 48, 64, 80, 96, 120`. Nilai `12px` hanya untuk padding dalam komponen kecil.
 
-| Aturan | Nilai |
-|---|---|
-| Lebar konten maksimal | 1200px |
-| Padding samping | 24px (mobile), 48px (desktop) |
-| Jarak antar section | 80px (mobile), 120px (desktop) |
-| Padding kartu | 24px |
-| Jarak antar elemen | 8–16px |
+| Aturan                | Nilai                          |
+| --------------------- | ------------------------------ |
+| Lebar konten maksimal | 1200px                         |
+| Padding samping       | 24px (mobile), 48px (desktop)  |
+| Jarak antar section   | 80px (mobile), 120px (desktop) |
+| Padding kartu         | 24px                           |
+| Jarak antar elemen    | 8–16px                         |
 
 ### 4.2 Radius
 
-| Elemen | Radius |
-|---|---|
-| Badge | 6px |
-| Input, tombol, code block | 8px |
-| Kartu | 16px |
-| Panel besar, mockup | 20px |
+| Elemen                     | Radius |
+| -------------------------- | ------ |
+| Badge                      | 6px    |
+| Input, tombol, code block  | 8px    |
+| Kartu                      | 16px   |
+| Panel besar, mockup        | 20px   |
 | Pill CLI dan tombol navbar | 9999px |
-| Wadah ikon | 50% |
+| Wadah ikon                 | 50%    |
 
 ### 4.3 Surface
 
-| Level | Token | Isi |
-|---|---|---|
-| 0 | `--bg-void` | Canvas |
-| 1 | `--surface-card` | Kartu, dropdown, panel |
-| 2 | `--surface-recessed` | Input, code block, well |
-| Khusus | `--surface-tint` | Sorotan hangat |
+| Level  | Token                | Isi                     |
+| ------ | -------------------- | ----------------------- |
+| 0      | `--bg-void`          | Canvas                  |
+| 1      | `--surface-card`     | Kartu, dropdown, panel  |
+| 2      | `--surface-recessed` | Input, code block, well |
+| Khusus | `--surface-tint`     | Sorotan hangat          |
 
 ### 4.4 Elevation
 
 ```css
 --shadow-key:
-  inset 0 1px 0 rgba(255,255,255,0.05),
-  0 0 0 1px var(--hairline),
-  inset 0 -1px 0 rgba(0,0,0,0.2);
+  inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 0 0 1px var(--hairline),
+  inset 0 -1px 0 rgba(0, 0, 0, 0.2);
 --shadow-key-hover:
-  inset 0 1px 0 rgba(255,255,255,0.10),
-  0 0 0 1px rgba(255,255,255,0.25),
-  inset 0 -1px 0 rgba(0,0,0,0.2);
---shadow-button: 0 4px 4px rgba(0,0,0,0.25);
---shadow-overlay: 0 4px 40px 8px rgba(0,0,0,0.4);
+  inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.25),
+  inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+--shadow-button: 0 4px 4px rgba(0, 0, 0, 0.25);
+--shadow-overlay: 0 4px 40px 8px rgba(0, 0, 0, 0.4);
 ```
 
 `--shadow-key` untuk kartu dan panel. `--shadow-overlay` hanya untuk elemen yang benar-benar melayang (dropdown, menu mobile).
@@ -210,9 +208,18 @@ Dua lapis di atas ilustrasi, di bawah teks.
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(to top, #0B070C 0%, rgba(11,7,12,0.7) 18%, transparent 42%),
-    radial-gradient(ellipse 60% 34% at 50% 48%,
-      rgba(11,7,12,0.58) 0%, rgba(11,7,12,0.55) 60%, transparent 100%);
+    linear-gradient(
+      to top,
+      #0b070c 0%,
+      rgba(11, 7, 12, 0.7) 18%,
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse 60% 34% at 50% 48%,
+      rgba(11, 7, 12, 0.58) 0%,
+      rgba(11, 7, 12, 0.55) 60%,
+      transparent 100%
+    );
 }
 ```
 
@@ -229,11 +236,11 @@ Opasitas minimal `0.55` di belakang teks menjaga subjudul tetap 4,5:1 bahkan di 
 
 ### 6.4 Tombol
 
-| Varian | Isian | Teks | Pemakaian |
-|---|---|---|---|
-| Primary | `--moon-cream` | `--bg-void` | Satu aksi utama per section |
-| Glass | `--glass-bg` + `--glass-border` | `--text-primary` | Navbar, di atas ilustrasi |
-| Ghost | transparan | `--text-secondary` | Link sekunder |
+| Varian  | Isian                           | Teks               | Pemakaian                   |
+| ------- | ------------------------------- | ------------------ | --------------------------- |
+| Primary | `--moon-cream`                  | `--bg-void`        | Satu aksi utama per section |
+| Glass   | `--glass-bg` + `--glass-border` | `--text-primary`   | Navbar, di atas ilustrasi   |
+| Ghost   | transparan                      | `--text-secondary` | Link sekunder               |
 
 Padding 12px 16px, 14px/600, radius 8px (kecuali pill navbar), tinggi sentuh minimal 44px.
 
@@ -288,12 +295,12 @@ Latar `--bg-void`, garis atas `--hairline`, padding 48px. Baris meta mono 12px `
 
 ## 8. Motion & Interaction
 
-| Interaksi | Durasi | Easing |
-|---|---|---|
-| Hover warna/border | 150ms | ease-out |
-| Dropdown buka/tutup | 180ms | `cubic-bezier(0.2, 0, 0, 1)` |
-| Transisi navbar | 240ms | ease-out |
-| Masuknya teks hero | 400ms, sekali saja | ease-out |
+| Interaksi           | Durasi             | Easing                       |
+| ------------------- | ------------------ | ---------------------------- |
+| Hover warna/border  | 150ms              | ease-out                     |
+| Dropdown buka/tutup | 180ms              | `cubic-bezier(0.2, 0, 0, 1)` |
+| Transisi navbar     | 240ms              | ease-out                     |
+| Masuknya teks hero  | 400ms, sekali saja | ease-out                     |
 
 - Animasikan hanya `opacity` dan `transform`, serta warna untuk hover.
 - Hormati `prefers-reduced-motion: reduce`.
@@ -303,17 +310,18 @@ Latar `--bg-void`, garis atas `--hairline`, padding 48px. Baris meta mono 12px `
 
 ## 9. Responsive
 
-| Breakpoint | Penyesuaian |
-|---|---|
-| `< 640px` | Menu menjadi tombol, grid 1 kolom, pill CLI selebar layar, subjudul boleh lebih dari dua baris |
-| `640–1023px` | Grid 2 kolom, menu tetap dalam tombol |
-| `≥ 1024px` | Navbar penuh, grid 3 kolom |
+| Breakpoint   | Penyesuaian                                                                                    |
+| ------------ | ---------------------------------------------------------------------------------------------- |
+| `< 640px`    | Menu menjadi tombol, grid 1 kolom, pill CLI selebar layar, subjudul boleh lebih dari dua baris |
+| `640–1023px` | Grid 2 kolom, menu tetap dalam tombol                                                          |
+| `≥ 1024px`   | Navbar penuh, grid 3 kolom                                                                     |
 
 ---
 
 ## 10. Do's and Don'ts
 
 ### Do
+
 - Pakai `--bg-void` sebagai satu-satunya canvas.
 - Pertahankan scrim di belakang teks hero.
 - Pakai `--shadow-key` pada kartu dan panel.
@@ -321,6 +329,7 @@ Latar `--bg-void`, garis atas `--hairline`, padding 48px. Baris meta mono 12px `
 - Ikuti grid 8px.
 
 ### Don't
+
 - Jangan memakai gradien ungu atau biru.
 - Jangan memakai crimson untuk paragraf atau link kecil.
 - Jangan menambah warna aksen baru.
@@ -334,29 +343,35 @@ Latar `--bg-void`, garis atas `--hairline`, padding 48px. Baris meta mono 12px `
 
 ```css
 :root {
-  --bg-void: #0B070C;
-  --accent-crimson: #B82532;
-  --accent-ember: #D94B43;
+  --bg-void: #0b070c;
+  --accent-crimson: #b82532;
+  --accent-ember: #d94b43;
   --surface-slate: #233044;
-  --moon-cream: #F3DFC1;
-  --text-primary: #FFFFFF;
-  --text-secondary: rgba(255,255,255,0.86);
-  --glass-bg: rgba(255,255,255,0.14);
-  --glass-border: rgba(255,255,255,0.32);
+  --moon-cream: #f3dfc1;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.86);
+  --glass-bg: rgba(255, 255, 255, 0.14);
+  --glass-border: rgba(255, 255, 255, 0.32);
 
-  --surface-card: #140E16;
-  --surface-recessed: #1C141E;
-  --surface-tint: #2A0F16;
-  --text-muted: rgba(255,255,255,0.64);
-  --hairline: rgba(255,255,255,0.12);
+  --surface-card: #140e16;
+  --surface-recessed: #1c141e;
+  --surface-tint: #2a0f16;
+  --text-muted: rgba(255, 255, 255, 0.64);
+  --hairline: rgba(255, 255, 255, 0.12);
 
-  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono: 'Geist Mono', 'JetBrains Mono', ui-monospace, monospace;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, monospace;
 
-  --space-1: 8px;   --space-2: 16px;  --space-3: 24px;
-  --space-4: 32px;  --space-5: 40px;  --space-6: 48px;
-  --space-8: 64px;  --space-10: 80px; --space-12: 96px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-10: 80px;
+  --space-12: 96px;
   --space-15: 120px;
 
   --radius-badge: 6px;
@@ -365,10 +380,14 @@ Latar `--bg-void`, garis atas `--hairline`, padding 48px. Baris meta mono 12px `
   --radius-panel: 20px;
   --radius-pill: 9999px;
 
-  --shadow-key: inset 0 1px 0 rgba(255,255,255,0.05), 0 0 0 1px var(--hairline), inset 0 -1px 0 rgba(0,0,0,0.2);
-  --shadow-key-hover: inset 0 1px 0 rgba(255,255,255,0.10), 0 0 0 1px rgba(255,255,255,0.25), inset 0 -1px 0 rgba(0,0,0,0.2);
-  --shadow-button: 0 4px 4px rgba(0,0,0,0.25);
-  --shadow-overlay: 0 4px 40px 8px rgba(0,0,0,0.4);
+  --shadow-key:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 0 0 1px var(--hairline),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+  --shadow-key-hover:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.25),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+  --shadow-button: 0 4px 4px rgba(0, 0, 0, 0.25);
+  --shadow-overlay: 0 4px 40px 8px rgba(0, 0, 0, 0.4);
 
   --page-max-width: 1200px;
 }
